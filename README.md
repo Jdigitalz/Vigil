@@ -1,5 +1,15 @@
-# add vigil banner here
-## 🛠️ Active Development! 🛠️
+<p align="center">
+  <img src="https://github.com/Jdigitalz/Vigil/blob/main/images/Vigil_banner.png?raw=true" alt="Vigil Banner">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Made%20with-Python-3776AB?logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/Made%20with-Java-ED8B00?logo=openjdk&logoColor=white">
+</p>
+
+<p align="center">🛠️ Active Development! 🛠️</p>
+
+---
 
 this project is a simple system administration tool created with python and java. Vigil has the ability to monitor system resources, send commands via tcp tunnel and view the screen of the connected agents. 
 
