@@ -1,0 +1,13 @@
+flowchart TD
+    A[Install Vigil Agent] --> B[Agent Starts on Boot]
+    B --> C[Agent Contacts Controller]
+    C --> D{Authenticated?}
+    D -->|No| E[Reject Connection]
+    D -->|Yes| F{Previously Approved?}
+    F -->|Yes| G[Register Agent]
+    F -->|No| H[Pending Approval]
+    H --> I[Administrator Approves]
+    I --> G
+    G --> J[Available in Dashboard]
+
+copy to markdown to make it easier to understand this

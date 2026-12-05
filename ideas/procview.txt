@@ -1,0 +1,12 @@
+Vigil Agent - Process Viewer
+Host: DESKTOP-01
+
+ PID    NAME                  CPU       MEMORY      STATUS
+ ----------------------------------------------------------
+ 1024   firefox               12.4%     1.2 GB      Running
+ 2048   python                 4.2%     256 MB      Running
+ 3012   plasmashell            2.1%     180 MB      Running
+ 4096   discord                1.5%     420 MB      Running
+ 5120   systemd                0.1%      12 MB      Running
+
+ Showing 5 of 142 processes

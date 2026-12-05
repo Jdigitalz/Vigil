@@ -1,0 +1,9 @@
+1. Should you keep new_agent?
+My recommendation is to separate agent installation from agent discovery.
+
+Here's how I'd structure it:
+- Agent installer: A standalone installer for Windows or Linux.
+- Vigil Agent: Installed as a background service that starts automatically when the machine boots.
+- Agent discovery: When an agent starts, it announces itself to the Vigil Controller.
+- Controller: Receives the connection request and makes the agent available in the dashboard, subject to your authorization policy.
+This means you don't need to generate a different binary every time you want to add a machine.
