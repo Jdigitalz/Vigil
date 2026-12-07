@@ -4,6 +4,7 @@ import shlex
 from rich.text import Text
 from rich.table import Table
 from rich.align import Align
+from rich.status import Status
 from rich.console import Console
 from prompt_toolkit import PromptSession
 from prompt_toolkit import HTML
@@ -120,9 +121,15 @@ def cmd_clear(agents_list, amount_alive):
 
 # main function controls the order in which screens appear
 def main():
+    status = Status(Text("Checking Hosts...", style="purple"),
+                    spinner="dots",
+                    spinner_style="purple",
+                    console=console)
+    status.start()
     agents_list = agent_reader()
     amount = awake_sweep(agents_list)
     try:
+        status.stop()
         dashboard(agents_list, amount)
         while True:
             option = center_input()
