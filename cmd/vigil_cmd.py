@@ -111,6 +111,7 @@ def dashboard(agent_list, amount_alive):
                            agent.get_os(),
                            agent.get_ip(),
                            agent.get_status())
+        agent_count += 1
     console.print(Align(data_table, "center"))
 
 
