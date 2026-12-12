@@ -13,7 +13,15 @@
 
 this project is a simple system administration tool created with python and java. Vigil has the ability to monitor system resources, send commands via tcp tunnel and view the screen of the connected agents. 
 
+---
+### Development Notice 📣
+I wanted to take a moment and apologize for the very slow development of Vigil. Many design choices are changing within Vigil (like changing the agent from Python to C), and they are taking longer than expected for development.
 
+Thank you for your patience.
+
+**Development has not been abandoned.**
+
+---
 ## Installation
 `Add installation commands here`
 
