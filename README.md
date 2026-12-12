@@ -79,3 +79,4 @@ The following commands are available after establishing a TCP shell connection w
 # 🔮 Future developments 🔮
 - GUI version of vigil
 - More monitoring based commands
+- Make windows version of Vigil
